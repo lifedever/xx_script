@@ -8,6 +8,7 @@ payload:
   - DOMAIN-SUFFIX,antigravity.google
   - DOMAIN-SUFFIX,anyrouter.top
   - DOMAIN-SUFFIX,augmentcode.com
+  - DOMAIN-SUFFIX,auth.meta.com
   - DOMAIN-SUFFIX,byteoversea.com
   - DOMAIN-SUFFIX,c.gle
   - DOMAIN-SUFFIX,chatgpt.com
@@ -24,6 +25,7 @@ payload:
   - DOMAIN-SUFFIX,huggingface.co
   - DOMAIN-SUFFIX,midjourney.com
   - DOMAIN-SUFFIX,mistral.ai
+  - DOMAIN-SUFFIX,muse.ai
   - DOMAIN-SUFFIX,nel.goog
   - DOMAIN-SUFFIX,oaiusercontent.com
   - DOMAIN-SUFFIX,oaiusercontent.org
